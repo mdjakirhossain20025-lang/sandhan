@@ -6,7 +6,7 @@
 
     <title>আমাদের সম্পর্কে | সন্ধান</title>
 
-    <meta name="description" content="সন্ধান একটি বাংলা তথ্যভিত্তিক ব্লগ। জ্ঞান, তথ্য, শিক্ষা ও প্রয়োজনীয় বিষয় সম্পর্কে জানুন সন্ধান-এর মাধ্যমে।">
+    <meta name="description" content="জাকির হোসাইন — Web Developer এবং Phulbari Government College-এর BSc শিক্ষার্থী। সন্ধান ওয়েবসাইট সম্পর্কে জানুন।">
 
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#003366">
@@ -470,6 +470,115 @@
             font-size: 13px;
         }
 
+
+        /* FOUNDER / DEVELOPER PROFILE */
+        .profile-section {
+            padding: 72px 0;
+            background: #fff;
+        }
+
+        .profile-card {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            align-items: center;
+            gap: 42px;
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 34px;
+            background: linear-gradient(135deg, #f7faff, #ffffff);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            box-shadow: var(--shadow);
+        }
+
+        .profile-photo-wrap {
+            position: relative;
+            width: min(100%, 280px);
+            aspect-ratio: 4 / 5;
+            margin: auto;
+        }
+
+        .profile-photo-wrap::before {
+            content: "";
+            position: absolute;
+            inset: 12px -12px -12px 12px;
+            border: 3px solid var(--accent);
+            border-radius: 22px;
+            pointer-events: none;
+        }
+
+        .profile-photo {
+            position: absolute;
+            inset: 0;
+            display: block;
+            width: 100%;
+            height: 100%;
+            max-width: 100%;
+            object-fit: cover;
+            object-position: center 35%;
+            border-radius: 20px;
+            box-shadow: 0 14px 30px rgba(0, 35, 75, .16);
+        }
+
+        .profile-info h2 {
+            color: var(--primary);
+            margin: 2px 0 8px;
+            font-size: clamp(28px, 4vw, 38px);
+        }
+
+        .profile-role {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 13px;
+            margin: 4px 0 18px;
+            color: var(--primary-light);
+            background: #eaf2fc;
+            border: 1px solid #dbe8f7;
+            border-radius: 30px;
+            font: 700 12px "Inter", sans-serif;
+            letter-spacing: .2px;
+        }
+
+        .profile-info p {
+            margin: 0 0 13px;
+            font-size: 16px;
+            line-height: 1.9;
+        }
+
+        .profile-info .college-name {
+            color: var(--primary);
+            font-weight: 700;
+            text-decoration: underline;
+            text-decoration-color: var(--accent);
+            text-decoration-thickness: 2px;
+            text-underline-offset: 4px;
+        }
+
+        @media (max-width: 700px) {
+            .profile-section {
+                padding: 55px 0;
+            }
+
+            .profile-card {
+                grid-template-columns: 1fr;
+                gap: 28px;
+                padding: 25px 20px;
+            }
+
+            .profile-photo-wrap {
+                width: min(100%, 230px);
+            }
+
+            .profile-info {
+                text-align: center;
+            }
+
+            .profile-info p {
+                font-size: 15px;
+            }
+        }
+
         /* TABLET */
 
         @media (max-width: 950px) {
@@ -799,6 +908,47 @@
 
             </div>
 
+        </div>
+    </section>
+
+
+    <!-- Developer Profile -->
+    <section class="profile-section" aria-labelledby="developer-name">
+        <div class="container">
+            <div class="section-heading">
+                <span class="eyebrow">MEET THE DEVELOPER</span>
+                <h2>ওয়েবসাইট নির্মাতা</h2>
+                <p>সন্ধান ওয়েবসাইটের পেছনের মানুষটির সঙ্গে পরিচিত হোন।</p>
+            </div>
+
+            <article class="profile-card">
+                <div class="profile-photo-wrap">
+                    <img
+                        class="profile-photo"
+                        src="Jakir-Hossain.webp"
+                        alt="জাকির হোসাইনের ছবি"
+                        width="600"
+                        height="600"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="profile-info">
+                    <span class="eyebrow">ABOUT THE DEVELOPER</span>
+                    <h2 id="developer-name">Jakir Hossaain</h2>
+                    <span class="profile-role">💻 WEB DEVELOPER</span>
+                    <p>
+                        আমি Jakir Hossaain, একজন Web Developer এবং
+                        <strong>BSc student</strong>। ওয়েব ডেভেলপমেন্ট,
+                        প্রযুক্তি ও নতুন কিছু শেখার প্রতি আমার আগ্রহ রয়েছে।
+                    </p>
+                    <p>
+                        আমি <span class="college-name"><u>Phulbari Government College</u></span>-এ
+                        BSc-তে অধ্যয়নরত। এই ওয়েবসাইটের মাধ্যমে জ্ঞান ও
+                        প্রয়োজনীয় তথ্য সহজভাবে সবার কাছে তুলে ধরার চেষ্টা করছি।
+                    </p>
+                </div>
+            </article>
         </div>
     </section>
 
